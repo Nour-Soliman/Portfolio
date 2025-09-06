@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mohamed Elfawi's Personal Portfolio" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="src/main.css" />
+    <link
+      rel="shortcut icon"
+      href="https://i.postimg.cc/9fqYVvxh/logo.png"
+      type="image/x-icon"
+    />
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+  </head>
+  <body>
+    <main>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img src="src/images/personal images/without glasses.jpg" alt="avatar" width="80" />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mohamed Elfawi">Nour Abd El-Sater</h1>
+            <p class="title"> AI & ML Engineer | Software Developer</p>
+          </div>
+
+          <button class="info-more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info-more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/ozlkyfxg.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mohamedelfawi1@gmail.com" class="contact-link"
+                  >noursalman912@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/vcdutftw.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+201277120963" class="contact-link"
+                  >+20 (10) 13-019686</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/uphbloed.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 100%; height: 100%"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="1982-06-23">December 4, 2004</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <lord-icon
+                  src="https://cdn.lordicon.com/onmwuuox.json"
+                  trigger="hover"
+                  colors="primary:#ffdb70,secondary:#ffdb70"
+                  style="width: 50px; height: 50px"
+                >
+                </lord-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Cairo, Egypt</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://github.com/Nour-Soliman"
+                class="social-link"
+                aria-label="Github"
+                ><ion-icon name="logo-github"></ion-icon
+              ></a>
+            </li>
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://www.facebook.com/share/1C8YXBLSy2/"
+                class="social-link"
+                aria-label="Facebook"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://www.linkedin.com/in/nour-a-soliman-a518432a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                class="social-link"
+                aria-label="X"
+                ><ion-icon name="logo-linkedin"></ion-icon
+              ></a>
+            </li>
+            <li class="social-item">
+              <a
+                target="_blank"
+                href="https://www.instagram.com/noursoliman379?igsh=MTVwdHNrenNqcGlrZw=="
+                class="social-link"
+                aria-label="Instagram"
+                ><ion-icon name="logo-instagram"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="main-content">
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>About</button>
+            </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Portfolio</button>
+            </li>
+            <!-- <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Blog</button>
+            </li> -->
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contact</button>
+            </li>
+          </ul>
+          <label class="switch" for="toggle-btn" aria-label="toggle-btn">
+            <input
+              id="toggle-btn"
+              type="checkbox"
+              class="input__check toggle-btn"
+            />
+            <span class="slider"></span>
+          </label>
+        </nav>
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <!-- <p>
+              Creative and detail-oriented web Developer with a strong
+              foundation in front-end development, specializing in responsive
+              and user-friendly web solutions. Proficient in HTML, CSS,
+              JavaScript, and advanced CSS techniques such as custom grid
+              layouts and animations. With hands-on experience in projects like
+              Natours, Forkify, and Mapty, I demonstrate expertise in modern web
+              design trends, JS Liberies, and APIs.
+            </p>
+            <p>
+              My unique approach includes providing comprehensive after-sale
+              services to clients, ensuring lasting satisfaction and success.
+              Equipped with a business background and a certified graduate of
+              the Digital Egypt Youth Program, I excel at delivering innovative
+              solutions for freelance and enterprise clients.
+            </p> -->
+            <!-- <p>
+              Ambitious Frontend Developer with a strong foundation in building
+              responsive and interactive web applications using HTML, CSS,
+              JavaScript, and modern tools. Proven experience in freelance
+              projects and real-world UI/UX implementations. Eager to join a
+              forward-thinking company where I can grow my skills in frameworks
+              like React and contribute to building high-quality user interfaces
+            </p> -->
+            <p>
+              I am a Computer Engineering student with a strong passion for Artificial Intelligence, Machine Learning, and Software Development.
+              I enjoy solving problems, analyzing data, and building intelligent systems that can make real-world impact. Through my academic journey and personal projects, I have gained experience in Data Analysis, Python OOP, Web Development, and Embedded Systems.
+
+              I am continuously expanding my knowledge by working on diverse projects, from scientific calculators and web applications to AI/ML models and Arduino-based systems. My goal is to combine creativity with technical expertise to develop innovative solutions that bridge the gap between software and hardware.
+
+              Beyond my current projects, I am also interested in Autonomous Systems, Recommendation Engines, and Digital Design. These fields inspire me to explore new technologies and push my skills toward shaping the future of intelligent and user-centered solutions.
+            </p>
+          </section>
+
+          <section class="service">
+            <h3 class="h3 service-title">What I'm doing</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <!-- <img
+                    src="https://i.postimg.cc/4389jZkP/icon-design.png"
+                    alt="icon"
+                    width="40"
+                  /> -->
+                  <lord-icon
+                    src="https://cdn.lordicon.com/qvltydof.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">AI & Machine Learning</h4>
+                  <p class="service-item-text">
+                    Exploring data analysis and building machine learning models to create intelligent solutions.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <!-- <img
+                    src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png"
+                    alt="icon"
+                    width="40"
+                  /> -->
+                  <lord-icon
+                    src="https://cdn.lordicon.com/yvjimpju.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Software Development (Back-End Focused)</h4>
+                  <p class="service-item-text">
+                    Developing applications using Python OOP and Java, with a special focus on back-end systems, APIs, and databases.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <lord-icon
+                    src="https://cdn.lordicon.com/njpauqoc.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Autonomous Systems</h4>
+                  <p class="service-item-text">
+                    Learning and exploring autonomous technologies to understand how intelligent systems can operate independently.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <!-- <img
+                    src="https://i.postimg.cc/0NL8zHpx/icon-photo.png"
+                    alt="icon"
+                    width="40"
+                  /> -->
+                  <lord-icon
+                    src="https://cdn.lordicon.com/lbcxnxti.json"
+                    trigger="hover"
+                    colors="primary:#ffdb70,secondary:#f4dc9c"
+                    style="width: 50px; height: 50px"
+                  >
+                  </lord-icon>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title"> Data Analysis</h4>
+                  <p class="service-item-text">
+                    Working with real datasets to extract insights through analysis, visualization, and modeling.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="testimonials">
+            <h3 class="h3 testimonials-title">Testimonials</h3>
+
+            <ul class="testimonials-list has-scrollbar">
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/zGDHfn3G/avatar-1.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Youssef, 10 years old
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      "Miss Nour makes Scratch so easy and fun. Now I can create my own games!"
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/DwY0yHtx/avatar-2.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                     Laila, 11 years old
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      "I love the Scratch classes with Miss Nour. She always helps me bring my ideas to life."
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/fRFWhX9F/avatar-3.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Parent of Sara, 9 years old
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                       "My daughter really enjoys Nour's Scratch classes. She learned logic and creativity in a fun way."
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="https://i.postimg.cc/zXv1Xv81/avatar-4.png"
+                      alt="avatar"
+                      data-testimonials-avatar
+                      width="60"
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                     Adam, 10 years old
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      "I really enjoy Miss Nour's Scratch classes. She makes coding super fun and easy to understand!"
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <div class="modal-container" data-modal-container>
+            <div class="overlay" data-overlay></div>
+
+            <section class="testimonials-modal">
+              <button class="modal-close-btn" data-modal-close-btn>
+                <ion-icon name="close-outline"></ion-icon>
+              </button>
+
+              <div class="modal-img-wrapper">
+                <figure class="modal-avatar-box">
+                  <img
+                    src="https://i.postimg.cc/zGDHfn3G/avatar-1.png"
+                    alt="Daniel Lewis"
+                    width="80"
+                    data-modal-img
+                  />
+                </figure>
+
+                <img
+                  src="https://i.postimg.cc/mZ00RwX7/icon-quote.png"
+                  alt="quote icon"
+                />
+              </div>
+
+              <div class="modal-content">
+                <h4 class="h3 modal-title" data-modal-title>Daniel Lewis</h4>
+                <time datetime="2023-06-14">14 June, 2023</time>
+
+                <div class="modal-text" data-modal-text>
+                  <p>
+                    Moh was hired to create a corporate identity. It's modern,
+                    clean and with a beautiful design that got a lot of praises
+                    from colleagues and visitors. We were very pleased with the
+                    work done. He has a lot of experience and is very concerned
+                    about the needs of client.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section class="clients">
+            <h3 class="h3 clients-title">Clients</h3>
+
+            <ul class="clients-list has-scrollbar">
+              <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="src/images/skills images/photo_2025-09-06_19-25-55-removebg-preview.png"
+                    alt="logo"
+                /></a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="src/images/skills images/icpc.png"
+                    alt="logo"
+                /></a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="src/images/skills images/ieee.png"
+                    alt="logo"
+                /></a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="src/images/skills images/msp.png"
+                    alt="logo"
+                /></a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="src/images/skills images/tech.png"
+                    alt="logo"
+                /></a>
+              </li>
+
+              <!-- <li class="clients-item">
+                <a href="#"
+                  ><img
+                    src="https://i.postimg.cc/SsWDN8NV/logo-6-color.png"
+                    alt="logo"
+                /></a>
+              </li> -->
+            </ul>
+          </section>
+        </article>
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Benha University Bachelor of Engineering<br />
+                  Major in Computer Engineering
+                </h4>
+                <span>Oct 2022- June 2027</span>
+                <p class="timeline-text">
+                  I am currently studying at Faculty of Engineering, Shoubra – Computer Department with a focus on Computer Engineering. I have maintained a GPA of 3.7, which reflects my dedication and strong grasp of technical subjects.
+                  This degree has provided me with a solid foundation in software development, back-end programming, and autonomous systems. During my studies, I gained comprehensive knowledge in Python programming, Object-Oriented Programming (OOP), data analysis, and system design.<br />
+                  Through my academic projects and practical experience, I developed strong problem-solving, coding, and software design skills. I also teach Scratch programming to children, which strengthened my communication, collaboration, and instructional abilities.
+                  I am passionate about AI, Machine Learning, back-end development, and autonomous systems, and I am also actively learning Graphic Design and UI/UX, continuously working on projects that enhance both my technical and creative skills.
+                  My experiences equip me to bridge the gap between technical solutions and educational strategies, creating impactful and meaningful learning experiences while advancing my expertise across multiple domains.
+                </p>
+              </li>
+
+              <!-- <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">New York Academy of Art</h4>
+                <span>2006 - 2007</span>
+                <p class="timeline-text">
+                  I chose my master degree in technology. There I deepened my
+                  knowledge, enhanced my skills in the area and learnt how to
+                  increase my career prospects in a competitive job market.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  High School of Art and Design
+                </h4>
+                <span>2003 - 2005</span>
+                <p class="timeline-text">
+                  There I learnt foundational courses and computer sciences
+                  fundamentals. In the institution, I chose my specialization in
+                  web-development that involves front-end and back-end
+                  technologies, user interface designs and content management
+                  systems.
+                </p>
+              </li> -->
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience & Interships</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Digital Egypt Pioneers Initiative - DEPI  Microsoft Machine Learning
+                   200 Hours
+                </h4>
+                <span>June 2025- December 2025</span>
+                <p class="timeline-text">
+                  Currently enrolled in the Microsoft Machine Learning Training program, gaining practical skills in data preprocessing, model building, evaluation, and deployment. Through this program, I am enhancing my knowledge in Python for Machine Learning, data analysis, and predictive modeling, while working on real-world datasets to develop robust and scalable ML solutions.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Deep Learning Specialization – Coursera (Andrew Ng) 
+                </h4>
+                <span>Set 2025 - Present</span>
+                <p class="timeline-text">
+                  Currently enrolled, gaining practical skills in neural networks, deep learning architectures, and AI model deployment. This program enhances my expertise in Artificial Intelligence and Machine Learning, complementing my projects and hands-on experience.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Autonomous Systems Projects & Workshops – Self-Study / Practical Experience 
+                </h4>
+                <span>July 2025 - Present</span>
+                <p class="timeline-text">
+                  Gaining hands-on experience in designing and programming autonomous systems, including sensors integration, control algorithms, and decision-making processes for intelligent devices. This experience complements my skills in AI and Machine Learning.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="skill">
+            <h3 class="h3 skills-title">My Skills</h3>
+
+            <ul class="skills-list content-card">
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Software Development (Back-End Focused)</h5>
+                  <data value="70">90%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 90%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">AI & Machine Learning</h5>
+                  <data value="90">90%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 90%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Data Analysis</h5>
+                  <data value="90">95%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 95%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Autonomous Systems</h5>
+                  <data value="80">85%</data>
+                </div>
+
+                <div class="skills-progress-bg">
+                  <div class="skills-progress-fill" style="width: 85%"></div>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <article class="portfolio" data-page="portfolio">
+          <header>
+            <h2 class="h2 article-title">Portfolio</h2>
+          </header>
+          <section class="projects">
+            <ul class="filter-list">
+              <li class="filter-item">
+                <button class="active" data-filter-btn>All</button>
+              </li>
+              <li class="filter-item">
+                <button data-filter-btn>Software & Backend</button>
+              </li>
+              <li class="filter-item">
+                <button data-filter-btn>Data Analysis</button>
+              </li>
+              <li class="filter-item">
+                <button data-filter-btn>AI & Machine Learning</button>
+              </li>
+            </ul>
+
+            <div class="filter-select-box">
+              <button class="filter-select" data-select>
+                <div class="select-value" data-select-value>
+                  Select Category
+                </div>
+
+                <div class="select-icon">
+                  <ion-icon name="chevron-down"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="select-list">
+                <li class="select-item">
+                  <button data-select-item>All</button>
+                </li>
+                <li class="select-item">
+                  <button data-select-item>Software & Backend</button>
+                </li>
+                <li class="select-item">
+                  <button data-select-item>Data Analysis</button>
+                </li>
+                <li class="select-item">
+                  <button data-select-item>AI & Machine Learning</button>
+                </li>
+              </ul>
+            </div>
+            <ul class="project-list">
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Data Analysis"
+              >
+                <a target="_blank" href="https://github.com/Nour-Soliman/Medical-Dashboard">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/photo_2025-09-06_20-44-45.jpg"
+                      alt="Medical-Dashboard"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Medical-Dashboard</h3>
+                  <p class="project-category">Data Analysis</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Data Analysis"
+              >
+                <a target="_blank" href="https://colab.research.google.com/drive/1_8BRxSA0YYjK9TbAPJ8rfkZzJawHzXLI?usp=sharing">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/Social-Media-Analysis.jpg"
+                      alt="SocialMedia-Dashboard"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">SocialMedia-Dashboard</h3>
+                  <p class="project-category">Data Analysis</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Data Analysis"
+              >
+                <a
+                  target="_blank"
+                  href="https://colab.research.google.com/drive/1kVZuYV_7Noam9ACrAIXvAvCwXLiR_Gdt?usp=sharing"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                      <p class="demo-user">demo user</p>
+                      <p class="demo-user">demo@example.com</p>
+                      <p class="demo-user">password:demodemo</p>
+                    </div>
+                    <img
+                      src="src/images/projects images/OIP.webp"
+                      alt="Housing-Dashboard"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Housing-Dashboard</h3>
+                  <p class="project-category">Data Analysis</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Data Analysis"
+              >
+                <a target="_blank" href="https://github.com/MaroWael/depi-session-17">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/sales.jpg"
+                      alt="SuperstoreSales-Dashboard"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">SuperstoreSales-Dashboard</h3>
+                  <p class="project-category">Data Analysis</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="AI & Machine Learning"
+              >
+                <a
+                  target="_blank"
+                  href="https://colab.research.google.com/drive/1OiCNOoeholL6YfRe5xiksoSSndJlzpbi?usp=sharing"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/home.png"
+                      alt="Housing price-model"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Housing price-model</h3>
+                  <p class="project-category">AI & Machine Learning</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Software & Backend"
+              >
+                <a
+                  target="_blank"
+                  href=""
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/cal.jpg"
+                      alt="scientific Calculator"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">scientific Calculator</h3>
+                  <p class="project-category">Software & Backend</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Software & Backend"
+              >
+                <a
+                  target="_blank"
+                  href=""
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/java.webp"
+                      alt="Java Application"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Java Application-OOP</h3>
+                  <p class="project-category">Software & Backend</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Software & Backend"
+              >
+                <a target="_blank" href="https://www.linkedin.com/posts/kerolos-hany-4b8630304_webdevelopment-travelwebsite-responsivedesign-ugcPost-7292669786474336256-C7sT?utm_source=share&utm_medium=member_android&rcm=ACoAAEopvh0BK50VNbZOhsTXQg491rCNG_NoGMc">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/Travel.jpg"
+                      alt="Shop Easy"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Travel Website</h3>
+                  <p class="project-category">Software & Backend</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="Software & Backend"
+              >
+                <a target="_blank" href="">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/projects images/skratch.png"
+                      alt="super-iphone"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Scratch for Kids</h3>
+                  <p class="project-category">Software & Backend</p>
+                </a>
+              </li>
+              <!-- <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi.github.io/ClothingEcommerce/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/ECommerce.png"
+                      alt="E-commerce"
+                      loading="lazy"
+                    />
+                  </figure>
+                  <h3 class="project-title">E-commerce</h3>
+                  <p class="project-category">Web Development</p>
+                </a>
+              </li>
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://natours-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/natours.png"
+                      alt="Natours"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Natours</h3>
+                  <p class="project-category">Web Development</p>
+                </a>
+              </li> -->
+
+              <!-- <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://mapty-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/mapty.png"
+                      alt="Mapty"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Mapty</h3>
+                  <p class="project-category">Web Design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://omnifood-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Omnifood.png"
+                      alt="Omnifood"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Omnifood</h3>
+                  <p class="project-category">Applications</p>
+                </a>
+              </li> -->
+
+              <!-- <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://dice-game-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Dice-Game.png"
+                      alt="dice game"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Dice-Game</h3>
+                  <p class="project-category">Web Design</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web design"
+              >
+                <a
+                  target="_blank"
+                  href="https://elfawi.github.io/Fashion-website/"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Fashion.png"
+                      alt="Fashion website"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Rivo</h3>
+                  <p class="project-category">Web Design</p>
+                </a>
+              </li> -->
+
+              <!-- <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://trillo-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+                    <img
+                      src="src/images/Projects/trillo.png"
+                      alt="Trillo"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Trillo</h3>
+                  <p class="project-category">Web Development</p>
+                </a>
+              </li> -->
+
+              <!-- <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a target="_blank" href="https://nexter-elfawi.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="src/images/Projects/Nexter.png"
+                      alt="Nexter"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Nexter</h3>
+                  <p class="project-category">Applications</p>
+                </a>
+              </li> -->
+            </ul>
+          </section>
+        </article>
+
+        <!-- <article class="blog" data-page="blog">
+          <header>
+            <h2 class="h2 article-title">Blog</h2>
+          </header>
+
+          <section class="blog-posts">
+            <ul class="blog-posts-list">
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/DysCZrWs/blog-1.jpg"
+                      alt="Design conferences in 2024"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2024-02-23">Feb 23, 2024</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Design conferences in 2024
+                    </h3>
+                    <p class="blog-text">
+                      In 2024, several exciting design conferences are set to
+                      take place, offering opportunities for professionals and
+                      enthusiasts to connect, learn, and share innovative ideas.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/QC7qFDMs/blog-2.jpg"
+                      alt="Best fonts every designer"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2024-01-29">Jan 29, 2024</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Best fonts every designer
+                    </h3>
+                    <p class="blog-text">
+                      When it comes to typography, choosing the right font is
+                      essential for effective design. In this article, I'll
+                      bring a brief overview of some of the best fonts that
+                      every designer should consider incorporating into their
+                      toolkit.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/W1T71QcL/blog-3.jpg"
+                      alt="Design digest #80"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-12-20">Dec 20, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Design digest #80</h3>
+                    <p class="blog-text">
+                      Hello, my friends. In this Design Digest, I'll show you a
+                      curated collection of the latest trends, insights, and
+                      innovations in the design world. This edition highlights
+                      key themes and discussions that are shaping the future of
+                      design.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/2S0n8yxh/blog-4.jpg"
+                      alt="2023 UI interactions"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-11-29">Nov 29, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">2023 UI interactions</h3>
+                    <p class="blog-text">
+                      As we move into 2024, 2023 was marked by the rapidly
+                      evolution of the landscape of UI interactions, driven by
+                      advancements in technology and user expectations. Dive
+                      with me in this text to see the main areas changed in this
+                      year.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/YCCmVkw9/blog-5.jpg"
+                      alt="The forgotten art of spacing"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-11-12">Nov 12, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      The forgotten art of spacing
+                    </h3>
+                    <p class="blog-text">
+                      In the realm of design, spacing is often an overlooked yet
+                      crucial element that can significantly impact the overall
+                      aesthetic and functionality of a composition. This post
+                      will emphasize the importance of white space, margins, and
+                      padding in creating visually appealing and effective
+                      designs.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="https://i.postimg.cc/zBCBvP16/blog-6.jpg"
+                      alt="Design digest #79"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Design</p>
+                      <span class="dot"></span>
+                      <time datetime="2023-10-20">Oct 20, 2023</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Design digest #79</h3>
+                    <p class="blog-text">
+                      Hi, my friends. In this Design Digest I'll focus in the
+                      tools and resources that we use daily in our projects.
+                      Also, I'll include examples of software recommendations,
+                      online courses, and design communities that foster
+                      collaboration and learning.
+                    </p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article> -->
+
+        <article class="contact" data-page="contact">
+          <header>
+            <h2 class="h2 article-title">Contact</h2>
+          </header>
+
+          <section class="mapbox" data-mapbox>
+            <figure>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13799.90421326384!2d31.34602994583771!3d30.152100647909208!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458143b70a85863%3A0x600757752eef802c!2z2KfZhNmF2LHYrNiMINin2YTZhdix2Kwg2KfZhNmC2KjZhNmK2KnYjCDYp9mE2YXYsdis2Iwg2YXYrdin2YHYuNipINin2YTZgtin2YfYsdip4oCsIDQ2MjEwMTA!5e0!3m2!1sar!2seg!4v1757184917453!5m2!1sar!2seg"
+                width="400"
+                height="300"
+                loading="lazy"
+              ></iframe>
+            </figure>
+          </section>
+
+          <section class="contact-form">
+            <h3 class="h3 form-title">Contact Form</h3>
+
+            <form class="form" data-form name="message-form" netlify>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="fullname"
+                  class="form-input"
+                  placeholder="Full name"
+                  required
+                  data-form-input
+                />
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="Email Address"
+                  required
+                  data-form-input
+                />
+              </div>
+
+              <textarea
+                name="message"
+                class="form-input"
+                placeholder="Your Message"
+                required
+                data-form-input=""
+              ></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script src="src/main.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
